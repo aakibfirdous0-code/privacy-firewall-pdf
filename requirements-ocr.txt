@@ -1,0 +1,4 @@
+# OPTIONAL: lets the app read text inside screenshots and black out sensitive lines (runs locally).
+# Install on your own computer with:  pip install -r requirements-ocr.txt
+# (Not recommended on Streamlit Cloud - it can fail to install there.)
+rapidocr-onnxruntime>=1.3
